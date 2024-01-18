@@ -1,7 +1,7 @@
 Welcome to the HOHWebApp wiki!
 
 
-## [Meetings](https://github.com/CMPUT301W23T22/QRCodesForNoobs/wiki/Meetings)
+## [Bi-Weekly Meetings](https://github.com/ECE492-W24/HOHWebApp/wiki/Bi%E2%80%90Weekly-Meetings)
 
 
 ## Team members
